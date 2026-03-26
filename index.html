@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV – Sanduni Thilakarathna</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Crimson Pro',Georgia,serif;background:#1c1508;padding:48px 24px 80px;}
+.page{max-width:860px;margin:0 auto;background:#fdf8ef;position:relative;}
+
+/* Ornamental border */
+.page::before{content:'';position:absolute;inset:10px;border:1px solid #c9a84c;pointer-events:none;z-index:0;}
+.page::after{content:'';position:absolute;inset:14px;border:0.5px solid #c9a84c44;pointer-events:none;z-index:0;}
+
+/* Header */
+.cv-header{padding:52px 72px 36px;text-align:center;position:relative;z-index:1;border-bottom:1px solid #c9a84c;}
+.header-ornament{display:flex;align-items:center;gap:16px;justify-content:center;margin-bottom:20px;}
+.orn-line{flex:1;max-width:100px;height:1px;background:linear-gradient(to right,transparent,#c9a84c);}
+.orn-line.right{background:linear-gradient(to left,transparent,#c9a84c);}
+.orn-diamond{width:6px;height:6px;background:#c9a84c;transform:rotate(45deg);}
+.cv-kicker{font-family:'Cinzel',serif;font-size:8px;letter-spacing:0.5em;text-transform:uppercase;color:#c9a84c;margin-bottom:18px;}
+.cv-name{font-family:'Cinzel',serif;font-size:48px;font-weight:400;color:#1c1508;line-height:1.1;letter-spacing:0.05em;margin-bottom:6px;}
+.cv-name strong{font-weight:700;color:#8b6914;}
+.cv-subtitle{font-family:'Crimson Pro',serif;font-size:14px;font-style:italic;color:#6b5c30;letter-spacing:0.1em;margin-bottom:20px;}
+.contact-row{display:flex;justify-content:center;gap:32px;flex-wrap:wrap;}
+.contact-row span{font-family:'Cinzel',serif;font-size:9px;letter-spacing:0.15em;color:#8b6914;}
+.contact-sep{color:#c9a84c;font-size:10px;}
+
+/* Summary */
+.summary{padding:28px 72px;background:#faf3e0;border-bottom:1px solid #c9a84c;position:relative;z-index:1;text-align:center;}
+.summary p{font-size:16px;font-style:italic;line-height:1.8;color:#2a1f08;font-weight:300;}
+.summary strong{font-style:normal;font-weight:600;color:#8b6914;}
+
+/* Body */
+.cv-body{display:grid;grid-template-columns:1fr 230px;position:relative;z-index:1;}
+.main-col{padding:44px 44px 44px 72px;border-right:1px solid #e8dfc8;}
+.side-col{padding:44px 52px 44px 36px;}
+
+/* Section */
+.section{margin-bottom:40px;}
+.sec-header{display:flex;align-items:center;gap:12px;margin-bottom:22px;}
+.sec-diamond{width:7px;height:7px;background:#c9a84c;transform:rotate(45deg);flex-shrink:0;}
+.sec-title{font-family:'Cinzel',serif;font-size:9px;letter-spacing:0.4em;text-transform:uppercase;color:#8b6914;}
+.sec-line{flex:1;height:0.5px;background:#e0d4b4;}
+
+/* Job */
+.job{margin-bottom:28px;padding-bottom:28px;border-bottom:0.5px dashed #e0d4b4;}
+.job:last-child{border-bottom:none;padding-bottom:0;}
+.job-top{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px;margin-bottom:3px;}
+.job-title{font-family:'Cinzel',serif;font-size:13px;font-weight:600;color:#1c1508;letter-spacing:0.05em;}
+.job-date{font-family:'Cinzel',serif;font-size:8.5px;letter-spacing:0.15em;color:#c9a84c;}
+.job-org{font-size:12px;font-style:italic;color:#8b7040;margin-bottom:10px;}
+.job-points{list-style:none;}
+.job-points li{font-size:13.5px;line-height:1.75;color:#3a2e18;padding-left:16px;position:relative;margin-bottom:4px;}
+.job-points li::before{content:'◆';position:absolute;left:0;color:#c9a84c;font-size:6px;top:7px;}
+
+/* Side */
+.edu-item{margin-bottom:18px;padding-bottom:18px;border-bottom:0.5px dashed #e0d4b4;}
+.edu-item:last-child{border-bottom:none;padding-bottom:0;}
+.edu-deg{font-family:'Cinzel',serif;font-size:11px;font-weight:600;color:#1c1508;line-height:1.4;letter-spacing:0.03em;margin-bottom:4px;}
+.edu-grade{font-size:12px;font-style:italic;color:#c9a84c;}
+.edu-school{font-size:11px;color:#8b7040;margin-top:2px;}
+.edu-year{font-family:'Cinzel',serif;font-size:9px;color:#b0a080;letter-spacing:0.1em;margin-top:3px;}
+
+.skill-item{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:0.5px dashed #e8dfc8;}
+.skill-item:last-child{border-bottom:none;}
+.skill-gem{width:5px;height:5px;background:#c9a84c;transform:rotate(45deg);flex-shrink:0;}
+.skill-name{font-size:12.5px;color:#3a2e18;}
+
+.lang-item{padding:7px 0;border-bottom:0.5px dashed #e8dfc8;}
+.lang-item:last-child{border-bottom:none;}
+.lang-row{display:flex;justify-content:space-between;margin-bottom:5px;}
+.lang-name{font-size:13px;color:#3a2e18;}
+.lang-level{font-family:'Cinzel',serif;font-size:8px;letter-spacing:0.1em;color:#c9a84c;text-transform:uppercase;}
+.lang-track{height:2px;background:#e8dfc8;}
+.lang-fill{height:2px;background:#c9a84c;}
+
+.byline-item{margin-bottom:14px;padding-bottom:14px;border-bottom:0.5px dashed #e0d4b4;}
+.byline-item:last-child{border-bottom:none;padding-bottom:0;}
+.byline-pub{font-family:'Cinzel',serif;font-size:7.5px;letter-spacing:0.25em;color:#c9a84c;text-transform:uppercase;margin-bottom:4px;}
+.byline-title{font-size:13px;font-style:italic;color:#3a2e18;line-height:1.45;}
+
+/* Footer */
+.cv-footer{padding:18px 72px;border-top:1px solid #c9a84c;display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1;}
+.footer-name{font-family:'Cinzel',serif;font-size:9px;letter-spacing:0.2em;color:#8b6914;}
+.footer-date{font-family:'Cinzel',serif;font-size:9px;letter-spacing:0.2em;color:#b0a080;}
+
+@media print{body{background:white;padding:0;}.page::before,.page::after{display:none;}}
+@media(max-width:700px){.cv-header,.summary{padding-left:28px;padding-right:28px;}.main-col{padding:32px 24px 32px 28px;}.side-col{padding:32px 28px;}.cv-body{grid-template-columns:1fr;}.cv-footer{padding:14px 28px;}}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="cv-header">
+    <p class="cv-kicker">Curriculum Vitae</p>
+    <div class="header-ornament">
+      <div class="orn-line"></div>
+      <div class="orn-diamond"></div>
+      <div class="orn-line right"></div>
+    </div>
+    <h1 class="cv-name">Sanduni <strong>Thilakarathna</strong></h1>
+    <p class="cv-subtitle">Journalist &nbsp;·&nbsp; Sub Editor &nbsp;·&nbsp; Broadcaster</p>
+    <div class="contact-row">
+      <span>+94 70 348 3389</span>
+      <span class="contact-sep">◆</span>
+      <span>s&#97;nduni.silv&#97;422&#64;gm&#97;il.com</span>
+      <span class="contact-sep">◆</span>
+      <span>linkedin.com/in/sanduni-thilakarathna</span>
+      <span class="contact-sep">◆</span>
+      <span>Sri Lankan · Born 1998.01.05</span>
+    </div>
+  </div>
+
+  <div class="summary">
+    <p>A <strong>multi-beat journalist</strong> with three years of experience across print, digital, and broadcast. Built two reader-facing newspaper sections at <strong>Monara</strong> that grew readership through bold editorial thinking. Equally skilled at writing a breaking political story, editing a page layout, and translating a presidential interview under deadline.</p>
+  </div>
+
+  <div class="cv-body">
+    <div class="main-col">
+
+      <div class="section">
+        <div class="sec-header">
+          <div class="sec-diamond"></div>
+          <span class="sec-title">Work Experience</span>
+          <div class="sec-line"></div>
+        </div>
+
+        <div class="job">
+          <div class="job-top">
+            <span class="job-title">Journalist</span>
+            <span class="job-date">2024 – 2026</span>
+          </div>
+          <p class="job-org">Monara Daily &amp; Sunday Newspaper</p>
+          <ul class="job-points">
+            <li>Wrote and edited news across politics, sport, environment, foreign affairs, archaeology, and social issues.</li>
+            <li>Was part of the team that edited a Provincial News page, verifying copy and checking layout before press.</li>
+            <li>Edited the Sunday news features and foreign news page each week, ensuring accuracy and clean layout.</li>
+            <li>Translated the Al Jazeera interview with President Ranil Wickremesinghe into a politically precise Sinhala version under deadline.</li>
+            <li>Launched the Kavi Dotha poetry page with three new reader formats (Kaviyata Kaviya, Matath Kaviyak Liyanno, Haiku Ananthaya) that grew readership.</li>
+            <li>Edited the Sandamadala tabloid and created the Next Up! page, spotlighting emerging talent and becoming one of the most-read sections.</li>
+            <li>Published news for the Monara website and presented programmes for the Monara YouTube channel.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-top">
+            <span class="job-title">Freelance Journalist</span>
+            <span class="job-date">2023</span>
+          </div>
+          <p class="job-org">Ceylon Newspapers (Pvt) Ltd</p>
+          <ul class="job-points">
+            <li>Reported and filed stories across multiple beats for a leading Sri Lankan newspaper group.</li>
+            <li>Built source networks and sharpened deadline discipline in a busy national newsroom.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-top">
+            <span class="job-title">Freelance Programme Presenter</span>
+            <span class="job-date">2017 – 2020</span>
+          </div>
+          <p class="job-org">Siyasa TV</p>
+          <ul class="job-points">
+            <li>Presented live and recorded television programmes, developing broadcast communication skills and on-camera discipline.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="sec-header">
+          <div class="sec-diamond"></div>
+          <span class="sec-title">Selected Work</span>
+          <div class="sec-line"></div>
+        </div>
+        <div class="byline-item">
+          <p class="byline-pub">Monara Sunday · Translation / Political</p>
+          <p class="byline-title">Al Jazeera interview with President Ranil Wickremesinghe: Sinhala edition</p>
+        </div>
+        <div class="byline-item">
+          <p class="byline-pub">Monara Sunday · Cultural Feature</p>
+          <p class="byline-title">Next Up!: introducing emerging artists to a national audience for the first time</p>
+        </div>
+        <div class="byline-item">
+          <p class="byline-pub">Monara · Editorial Innovation</p>
+          <p class="byline-title">Kaviyata Kaviya: reader-driven poetry exchange that grew weekly readership</p>
+        </div>
+        <div class="byline-item">
+          <p class="byline-pub">Monara · Environment / Archaeology</p>
+          <p class="byline-title">Long-form features on Sri Lankan archaeological heritage and environmental policy</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="side-col">
+
+      <div class="section">
+        <div class="sec-header">
+          <div class="sec-diamond"></div>
+          <span class="sec-title">Education</span>
+          <div class="sec-line"></div>
+        </div>
+        <div class="edu-item">
+          <p class="edu-deg">B.A. Communication Studies (Hons)</p>
+          <p class="edu-grade">Second Class Upper Division</p>
+          <p class="edu-school">Eastern University, Sri Lanka</p>
+          <p class="edu-year">2019 – 2023</p>
+        </div>
+        <div class="edu-item">
+          <p class="edu-deg">Diploma in English Language</p>
+          <p class="edu-school">IMBS Green Campus</p>
+          <p class="edu-year">2022 – 2023</p>
+        </div>
+        <div class="edu-item">
+          <p class="edu-deg">Announcer Training</p>
+          <p class="edu-school">SLBC Academy of Media Studies, Kothmale</p>
+          <p class="edu-year">2017</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="sec-header">
+          <div class="sec-diamond"></div>
+          <span class="sec-title">Skills</span>
+          <div class="sec-line"></div>
+        </div>
+        <div class="skill-item"><div class="skill-gem"></div><span class="skill-name">News Writing</span></div>
+        <div class="skill-item"><div class="skill-gem"></div><span class="skill-name">News Editing</span></div>
+        <div class="skill-item"><div class="skill-gem"></div><span class="skill-name">Page Layout</span></div>
+        <div class="skill-item"><div class="skill-gem"></div><span class="skill-name">Feature Writing</span></div>
+        <div class="skill-item"><div class="skill-gem"></div><span class="skill-name">Interviewing</span></div>
+        <div class="skill-item"><div class="skill-gem"></div><span class="skill-name">Translation (EN/SI)</span></div>
+        <div class="skill-item"><div class="skill-gem"></div><span class="skill-name">CMS Publishing</span></div>
+        <div class="skill-item"><div class="skill-gem"></div><span class="skill-name">Video Presenting</span></div>
+        <div class="skill-item"><div class="skill-gem"></div><span class="skill-name">Digital Writing</span></div>
+      </div>
+
+      <div class="section">
+        <div class="sec-header">
+          <div class="sec-diamond"></div>
+          <span class="sec-title">Languages</span>
+          <div class="sec-line"></div>
+        </div>
+        <div class="lang-item">
+          <div class="lang-row"><span class="lang-name">Sinhala</span><span class="lang-level">Native</span></div>
+          <div class="lang-track"><div class="lang-fill" style="width:100%"></div></div>
+        </div>
+        <div class="lang-item">
+          <div class="lang-row"><span class="lang-name">English</span><span class="lang-level">Professional</span></div>
+          <div class="lang-track"><div class="lang-fill" style="width:82%"></div></div>
+        </div>
+        <div class="lang-item">
+          <div class="lang-row"><span class="lang-name">Tamil</span><span class="lang-level">Basic</span></div>
+          <div class="lang-track"><div class="lang-fill" style="width:28%"></div></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="cv-footer">
+    <span class="footer-name">J. Sanduni Lakshika Thilakarathna Silva</span>
+    <span class="footer-date">March 2026</span>
+  </div>
+
+</div>
+</body>
+</html>
